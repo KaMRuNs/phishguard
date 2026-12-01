@@ -1,0 +1,42 @@
+{
+  "raw_rows": 235795,
+  "missing_values": 0,
+  "duplicate_count": 425,
+  "rows_before_host_dedup": 459766,
+  "conflicting_label_hosts": 195,
+  "total_samples": 432230,
+  "phishing_samples": 84114,
+  "legitimate_samples": 348116,
+  "class_distribution": {
+    "phishing": 84114,
+    "legitimate": 348116
+  },
+  "source_counts": {
+    "phiusiil_legitimate": 134792,
+    "phiusiil_phishing": 84114,
+    "tranco_legitimate": 213324
+  },
+  "split_sizes": {
+    "train": 302561,
+    "test": 64835,
+    "val": 64834
+  },
+  "feature_names": [
+    "url_length",
+    "domain_length",
+    "ip_address_flag",
+    "num_dots",
+    "num_hyphens",
+    "num_underscores",
+    "num_digits",
+    "digit_ratio",
+    "subdomain_count",
+    "suspicious_keyword_count",
+    "url_entropy",
+    "tld_length",
+    "is_url_shortener",
+    "has_port",
+    "domain_hyphen_count",
+    "domain_digit_count"
+  ]
+}

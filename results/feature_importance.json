@@ -1,0 +1,68 @@
+{
+  "random_forest": [
+    {
+      "feature": "subdomain_count",
+      "importance": 0.4263025879283502
+    },
+    {
+      "feature": "url_entropy",
+      "importance": 0.13879995821284616
+    },
+    {
+      "feature": "domain_length",
+      "importance": 0.09885270422965925
+    },
+    {
+      "feature": "url_length",
+      "importance": 0.0959065077078457
+    },
+    {
+      "feature": "num_dots",
+      "importance": 0.06243170666510774
+    },
+    {
+      "feature": "num_digits",
+      "importance": 0.04254257971103955
+    },
+    {
+      "feature": "digit_ratio",
+      "importance": 0.03788806748451263
+    },
+    {
+      "feature": "domain_digit_count",
+      "importance": 0.03239948946645544
+    },
+    {
+      "feature": "tld_length",
+      "importance": 0.030926632314334353
+    },
+    {
+      "feature": "num_hyphens",
+      "importance": 0.01485057170655692
+    },
+    {
+      "feature": "domain_hyphen_count",
+      "importance": 0.01300856697418368
+    },
+    {
+      "feature": "suspicious_keyword_count",
+      "importance": 0.0055641339199043955
+    },
+    {
+      "feature": "ip_address_flag",
+      "importance": 0.0003618798905784972
+    },
+    {
+      "feature": "is_url_shortener",
+      "importance": 0.00012665516409047844
+    },
+    {
+      "feature": "has_port",
+      "importance": 3.78951127514128e-05
+    },
+    {
+      "feature": "num_underscores",
+      "importance": 6.351178374189947e-08
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+pandas
+numpy
+scikit-learn
+joblib
+matplotlib
+seaborn
+pydantic
+python-dotenv
+google-genai>=1.0,<3.0
+sqlalchemy
+pytest
+httpx
+tldextract

@@ -1,0 +1,29 @@
+{
+  "trained_at": "2026-11-18T15:50:19.803534+00:00",
+  "feature_extractor_version": "2.0",
+  "feature_names": [
+    "url_length",
+    "domain_length",
+    "ip_address_flag",
+    "num_dots",
+    "num_hyphens",
+    "num_underscores",
+    "num_digits",
+    "digit_ratio",
+    "subdomain_count",
+    "suspicious_keyword_count",
+    "url_entropy",
+    "tld_length",
+    "is_url_shortener",
+    "has_port",
+    "domain_hyphen_count",
+    "domain_digit_count"
+  ],
+  "input": "host-level features of https://host (www stripped); path/query/scheme ignored",
+  "label_convention": {
+    "phishing": 1,
+    "legitimate": 0
+  },
+  "train_rows": 302561,
+  "random_state": 42
+}

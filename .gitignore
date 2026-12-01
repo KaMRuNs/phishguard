@@ -1,0 +1,30 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environment secrets
+.env
+.env.*
+
+# Node
+node_modules/
+dist/
+
+# Database
+*.db
+*.sqlite3
+
+# IDE
+.vscode/
+
+# Raw dataset (re-download, see README). Results and the small LR model are kept as deliverables.
+# random_forest.joblib is ~275 MB (over GitHub's 100 MB limit): regenerate with `python -m ml.train`.
+backend/saved_models/random_forest.joblib
+dataset/raw/
+dataset/processed/features.csv
+
+# OS
+.DS_Store
+Thumbs.db
