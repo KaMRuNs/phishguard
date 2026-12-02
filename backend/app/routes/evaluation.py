@@ -1,3 +1,4 @@
+import csv
 import json
 
 from fastapi import APIRouter, HTTPException
@@ -20,3 +21,25 @@ def evaluation():
             "prediction_time_ms_per_sample", "confusion_matrix", "test_rows")}
     imp = RESULTS_DIR / "feature_importance.json"
     return {"models": models, "feature_importance": json.loads(imp.read_text())["random_forest"] if imp.exists() else []}
+
+
+@router.get("/evaluation/unseen")
+def evaluation_unseen():
+    f = RESULTS_DIR / "unseen_test.csv"
+    if not f.exists():
+        raise HTTPException(status_code=404, detail="No unseen evaluation results. Run python -m ml.evaluate")
+    with f.open(newline="", encoding="utf-8") as fp:
+        rows = [
+            {
+                "url": r["url"],
+                "actual": r["actual"],
+                "lr": r["lr"],
+                "lr_p": float(r["lr_p"]),
+                "rf": r["rf"],
+                "rf_p": float(r["rf_p"]),
+                "rules": r["rules"],
+                "risk_level": r["risk_level"],
+            }
+            for r in csv.DictReader(fp)
+        ]
+    return {"rows": rows}

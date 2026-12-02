@@ -58,3 +58,13 @@ def test_evaluation_and_dataset(client):
     assert "random_forest" in client.get("/api/v1/evaluation").json()["models"]
     assert client.get("/api/v1/dataset/stats").json()["total_samples"] > 0
     assert len(client.get("/api/v1/dataset/preview?limit=5").json()["rows"]) == 5
+
+
+def test_evaluation_unseen(client):
+    r = client.get("/api/v1/evaluation/unseen")
+    if r.status_code == 200:
+        rows = r.json()["rows"]
+        assert len(rows) > 0
+        assert {"url", "actual", "lr", "lr_p", "rf", "rf_p", "rules", "risk_level"} <= set(rows[0].keys())
+    else:
+        assert r.status_code == 404
